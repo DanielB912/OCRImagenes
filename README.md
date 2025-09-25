@@ -3,6 +3,7 @@
 Este proyecto fue desarrollado como práctica para **procesar un lote de imágenes con OCR** (reconocimiento óptico de caracteres).  
 El objetivo es extraer montos de facturas o calificaciones de notas y verificar que los cálculos (sumatorias o promedios) sean correctos.
 
+INTEGRANTES: Daniel Henry Balderrama Alba y Luis Fernando Guzmán Oporto
 ---
 
 ## 🚀 Proceso de Desarrollo
